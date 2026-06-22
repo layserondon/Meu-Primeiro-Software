@@ -31,9 +31,3 @@ objetivo_princ_longo_prazo = input("O que você quer ter alcançado me 20 anos: 
 registro_objetivo.update({'Objetivo a Longo prazo': objetivo_princ_longo_prazo})
 objetivo_secund_curto_prazo = input("Em 2 anos ou menos o que você quer ter conquistado e/ou quitado: ") #update:(front-end) fazer um box de seleção com objetivos pré-selec
 registro_objetivo.update({"Objetivo a Curto Prazo": objetivo_secund_curto_prazo})
-
-def relatorio_registros(registro_renda, registro_gastos, registro_objetivo):
-    relatorio_registro = [registro_renda, registro_gastos, registro_objetivo]
-    return print(relatorio_registro)
-
-relatorio_registros()
